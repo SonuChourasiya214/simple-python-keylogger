@@ -1,0 +1,67 @@
+# 🔐 Simple Python Keylogger (Educational Project)
+
+## 📌 Overview
+This project demonstrates a **basic keylogger** built using Python.  
+It is created **strictly for educational and cybersecurity learning purposes** to understand how keystroke logging works and how such behavior can be detected and prevented.
+
+---
+
+## 🎯 Project Objectives
+- Understand keyboard event monitoring
+- Learn how keylogging malware works
+- Gain defensive cybersecurity knowledge
+- Improve malware analysis fundamentals
+
+---
+
+## ⚙️ How It Works
+1. Uses the `pynput` library to listen for keyboard events
+2. Captures every key pressed by the user
+3. Saves keystrokes into a local text file
+4. Special keys are logged in readable format
+5. Program stops safely when `ESC` key is pressed
+
+---
+
+## 🧠 Technologies Used
+- Python 3
+- pynput
+- File handling
+- Keyboard event listeners
+
+---
+
+## 🖥️ Supported OS
+- Windows (Recommended)
+- Linux (GUI session required)
+
+---
+
+## 📦 Installation
+
+### Windows
+```bash
+pip install pynput
+Kali Linux
+bash
+Copy code
+sudo apt install python3-pynput
+▶️ Usage
+bash
+Copy code
+python simplekeylogger.py
+Type anything in any application
+
+Press ESC to stop
+
+Logs are saved in keylog.txt
+
+📁 Sample Output
+css
+Copy code
+hello [space] test [space] 123
+[enter]
+🛡️ Ethical Disclaimer
+⚠️ This project is intended only for educational purposes.
+Unauthorized use of keyloggers on systems without consent is illegal and unethical.
+
