@@ -1,0 +1,5 @@
+
+
+--- Keylogger Started at 2025-12-23 21:11:41.660246 ---
+notepad [Key.enter] this [Key.space] is [Key.space] sample [Key.space] of [Key.space] keylogger [Key.space] and [Key.space] password [Key.space] is [Key.space]  [Key.shift] Pa [Key.shift_r] SS [Key.shift_r]  [Key.shift_r]  [Key.shift_r] W [Key.backspace] woo [Key.backspace] rd12345 [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.esc] 
+--- Keylogger Stopped ---
